@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #222;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+#game {
+  width: 400px;
+  height: 100vh;
+  background: #555;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+}
+.roadLine {
+  width: 8px;
+  height: 80px;
+  background: white;
+  position: absolute;
+  left: 195px;
+}
+#car {
+  width: 50px;
+  height: 90px;
+  background: red;
+  position: absolute;
+  border:2px solid black;
+  bottom: 20px;
+  left: 175px;
+  border-radius: 10px;
+}
+.enemy {
+  width: 50px;
+  height: 90px;
+  background: blue;
+  position: absolute;
+  top: -120px;
+  border:  2px solid black;
+  border-radius: 10px;
+}
+#score {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 22px;
+  color: white;
+}
+#gameOver {
+  display: none;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+ transform: translate(-50%, -50%);
+  font-size: 32px;
+  color: yellow;
+  text-align: center;
+}
